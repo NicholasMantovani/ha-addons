@@ -1,7 +1,7 @@
 # Home Assistant add-on configuration
 # https://developers.home-assistant.io/docs/add-ons/configuration
 name: Shelfmark
-version: "1.7.0.1"
+version: "1.7.2"
 slug: shelfmark
 description: >-
   Search and download books and audiobooks from multiple sources, with

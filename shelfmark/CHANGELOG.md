@@ -5,6 +5,11 @@ version bumps are added automatically by the `sync-upstream` workflow.
 
 <!-- next-entry -->
 
+## 1.7.2
+
+- Bump shelfmark to [v1.7.2](https://github.com/calibrain/shelfmark/releases/tag/v1.7.2) (upstream release of 2026-11-26).
+  See the upstream release notes for details.
+
 ## 1.7.0.1
 
 - Home Assistant Ingress: open Shelfmark from the Home Assistant sidebar,
