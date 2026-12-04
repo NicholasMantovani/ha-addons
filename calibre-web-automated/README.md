@@ -19,6 +19,9 @@ included in Home Assistant backups.
 Opens inside Home Assistant through **Ingress** (also remotely), plus a
 direct LAN port.
 
+Looking for faster fixes and better Kobo Sync? See the **Calibre-Web NextGen**
+add-on in the same repository (same data, install only one of the two).
+
 See the **Documentation** tab for setup, OPDS and Kobo Sync instructions.
 
 [cwa]: https://github.com/crocodilestick/Calibre-Web-Automated

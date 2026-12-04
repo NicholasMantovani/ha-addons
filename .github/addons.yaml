@@ -21,3 +21,8 @@ addons:
     upstream_repo: calibrain/shelfmark
     image: ghcr.io/calibrain/shelfmark
     auto_update: true
+
+  calibre-web-nextgen:
+    upstream_repo: new-usemame/Calibre-Web-NextGen
+    image: ghcr.io/new-usemame/calibre-web-nextgen
+    auto_update: true

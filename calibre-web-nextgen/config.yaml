@@ -1,0 +1,65 @@
+# Home Assistant add-on configuration
+# https://developers.home-assistant.io/docs/add-ons/configuration
+name: Calibre-Web NextGen
+version: "4.1.76"
+slug: calibre_web_nextgen
+description: >-
+  Community continuation of Calibre-Web Automated: e-book library with
+  automatic ingest, new UI, improved Kobo Sync, KOReader sync and OPDS.
+url: https://github.com/NicholasMantovani/ha-addons/tree/main/calibre-web-nextgen
+arch:
+  - aarch64
+  - amd64
+
+# The upstream image (LinuxServer.io base) ships its own s6-overlay v3 as PID 1.
+# Supervisor's docker-init (tini) must NOT be injected in front of it.
+init: false
+
+# Home Assistant Ingress: the web UI opens inside Home Assistant (sidebar /
+# "Open Web UI") and works wherever Home Assistant is reachable, including
+# remotely. nginx on 8099 (default ingress port) maps X-Ingress-Path to X-Script-Name.
+ingress: true
+panel_icon: mdi:book-open-variant
+
+# Direct port: LAN access, OPDS readers and Kobo Sync (these cannot use
+# Ingress because they authenticate on their own, without a Home Assistant
+# session). Can be disabled in the add-on Network section.
+ports:
+  8083/tcp: 8083
+ports_description:
+  8083/tcp: Direct access (web UI on LAN, OPDS, Kobo Sync)
+# Health monitoring: upstream Docker HEALTHCHECK (cwa-healthcheck: web app,
+# library database, ingest and metadata services).
+
+# Books live in /share or /media so they are reachable via Samba and the
+# Media Browser. Application state lives in /data (always mounted, persistent,
+# included in add-on backups).
+map:
+  - type: share
+    read_only: false
+  - type: media
+    read_only: false
+
+# `mount --bind` needs CAP_SYS_ADMIN. Docker's default AppArmor profile
+# (applied by Supervisor when no custom profile is shipped) denies mount(2)
+# even with that capability, so AppArmor must be disabled for this add-on.
+privileged:
+  - SYS_ADMIN
+apparmor: false
+
+options:
+  library_path: /share/calibre/library
+  ingest_path: /share/calibre/ingest
+  puid: 0
+  pgid: 0
+  timezone: Europe/Rome
+  env_vars: []
+schema:
+  library_path: str
+  ingest_path: str
+  puid: int(0,65535)
+  pgid: int(0,65535)
+  timezone: str
+  env_vars:
+    - name: match(^[A-Za-z_][A-Za-z0-9_]*$)
+      value: str

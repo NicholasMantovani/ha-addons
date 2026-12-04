@@ -1,0 +1,29 @@
+---
+configuration:
+  library_path:
+    name: Percorso libreria
+    description: >-
+      Cartella che contiene la libreria Calibre (metadata.db). Deve trovarsi
+      in /share o /media. Viene creata automaticamente se non esiste.
+  ingest_path:
+    name: Percorso ingest
+    description: >-
+      Cartella di deposito per i nuovi libri. I file vengono importati
+      automaticamente e poi ELIMINATI da questa cartella. Deve trovarsi in
+      /share o /media e non deve essere dentro la cartella della libreria.
+  puid:
+    name: ID utente (PUID)
+    description: UID proprietario dei file della libreria. 0 = root (ideale per Samba).
+  pgid:
+    name: ID gruppo (PGID)
+    description: GID proprietario dei file della libreria. 0 = root (ideale per Samba).
+  timezone:
+    name: Fuso orario
+    description: Nome del fuso orario IANA, es. Europe/Rome.
+  env_vars:
+    name: Variabili d'ambiente aggiuntive
+    description: >-
+      Variabili d'ambiente aggiuntive passate a Calibre-Web NextGen
+      (ad esempio NETWORK_SHARE_MODE=true). PUID, PGID e TZ qui vengono ignorate.
+network:
+  8083/tcp: Accesso diretto (interfaccia web in LAN, OPDS, Kobo Sync)

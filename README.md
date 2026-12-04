@@ -31,6 +31,7 @@ access), with no extra ports to open. Direct LAN ports remain available
 | | Add-on | Version | Description |
 | --- | --- | --- | --- |
 | <img src="calibre-web-automated/icon.png" width="48"> | [Calibre-Web Automated](calibre-web-automated/) | [![Version](https://img.shields.io/github/v/release/NicholasMantovani/ha-addons?filter=calibre-web-automated-*&label=)](https://github.com/NicholasMantovani/ha-addons/releases?q=calibre-web-automated) | E-book library with automatic ingest, conversion, OPDS and Kobo Sync |
+| <img src="calibre-web-nextgen/icon.png" width="48"> | [Calibre-Web NextGen](calibre-web-nextgen/) | [![Version](https://img.shields.io/github/v/release/NicholasMantovani/ha-addons?filter=calibre-web-nextgen-*&label=)](https://github.com/NicholasMantovani/ha-addons/releases?q=calibre-web-nextgen) | Community continuation of Calibre-Web Automated: faster fixes, new UI, better Kobo Sync (shelves as collections), KOReader sync. Use it **instead of** Calibre-Web Automated |
 | <img src="shelfmark/icon.png" width="48"> | [Shelfmark](shelfmark/) | [![Version](https://img.shields.io/github/v/release/NicholasMantovani/ha-addons?filter=shelfmark-*&label=)](https://github.com/NicholasMantovani/ha-addons/releases?q=shelfmark) | Search and download books and audiobooks, imported automatically into Calibre-Web Automated |
 
 ### Using them together
@@ -41,7 +42,8 @@ Shelfmark ──downloads──▶ /media/calibre/ingest ──CWA imports──
     └──────────── "Library Check" reads metadata.db (read-only) ◀───────┘
 ```
 
-1. In **Calibre-Web Automated**, set `library_path: /media/calibre/library`
+1. In **Calibre-Web NextGen** (or **Calibre-Web Automated**: install only one
+   of the two), set `library_path: /media/calibre/library`
    and `ingest_path: /media/calibre/ingest`.
 2. In **Shelfmark**, keep the defaults (`download_path: /media/calibre/ingest`,
    `calibre_library_path: /media/calibre/library`).
@@ -95,4 +97,5 @@ pre-release, lower than `4.0.8`.
 
 The add-on packaging in this repository is released under the
 [MIT License](LICENSE). Each upstream application keeps its own license:
-Calibre-Web Automated (GPL-3.0), Shelfmark (MIT).
+Calibre-Web Automated (GPL-3.0), Calibre-Web NextGen (GPL-3.0), Shelfmark
+(MIT).
