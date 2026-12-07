@@ -3,5 +3,5 @@
 # Image tags are kept in sync with upstream releases by
 # .github/workflows/sync-upstream.yml - do not change the format of these lines.
 build_from:
-  aarch64: "ghcr.io/calibrain/shelfmark:v1.7.2"
-  amd64: "ghcr.io/calibrain/shelfmark:v1.7.2"
+  aarch64: "ghcr.io/calibrain/shelfmark:v1.8.0"
+  amd64: "ghcr.io/calibrain/shelfmark:v1.8.0"
