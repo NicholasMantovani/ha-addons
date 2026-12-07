@@ -3,5 +3,5 @@
 # Image tags are kept in sync with upstream releases by
 # .github/workflows/sync-upstream.yml - do not change the format of these lines.
 build_from:
-  aarch64: "ghcr.io/new-usemame/calibre-web-nextgen:v4.1.76"
-  amd64: "ghcr.io/new-usemame/calibre-web-nextgen:v4.1.76"
+  aarch64: "ghcr.io/new-usemame/calibre-web-nextgen:v4.1.78"
+  amd64: "ghcr.io/new-usemame/calibre-web-nextgen:v4.1.78"

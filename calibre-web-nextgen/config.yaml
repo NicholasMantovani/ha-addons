@@ -1,7 +1,7 @@
 # Home Assistant add-on configuration
 # https://developers.home-assistant.io/docs/add-ons/configuration
 name: Calibre-Web NextGen
-version: "4.1.76"
+version: "4.1.78"
 slug: calibre_web_nextgen
 description: >-
   Community continuation of Calibre-Web Automated: e-book library with

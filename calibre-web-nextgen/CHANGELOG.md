@@ -5,6 +5,11 @@ version bumps are added automatically by the `sync-upstream` workflow.
 
 <!-- next-entry -->
 
+## 4.1.78
+
+- Bump Calibre-Web-NextGen to [v4.1.78](https://github.com/new-usemame/Calibre-Web-NextGen/releases/tag/v4.1.78) (upstream release of 2026-12-07).
+  See the upstream release notes for details.
+
 ## 4.1.76
 
 - Initial release of the add-on, based on Calibre-Web NextGen
