@@ -3,5 +3,5 @@
 # Image tags are kept in sync with upstream releases by
 # .github/workflows/sync-upstream.yml - do not change the format of these lines.
 build_from:
-  aarch64: "crocodilestick/calibre-web-automated:v4.0.8"
-  amd64: "crocodilestick/calibre-web-automated:v4.0.8"
+  aarch64: "crocodilestick/calibre-web-automated:v5.0.0"
+  amd64: "crocodilestick/calibre-web-automated:v5.0.0"

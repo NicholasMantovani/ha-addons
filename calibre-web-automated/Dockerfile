@@ -6,7 +6,7 @@
 # The default below allows a plain `docker build` and is kept in sync by
 # .github/workflows/sync-upstream.yml.
 # ==============================================================================
-ARG BUILD_FROM=crocodilestick/calibre-web-automated:v4.0.8
+ARG BUILD_FROM=crocodilestick/calibre-web-automated:v5.0.0
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 

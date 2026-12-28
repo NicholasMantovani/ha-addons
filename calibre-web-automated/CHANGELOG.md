@@ -5,6 +5,11 @@ version bumps are added automatically by the `sync-upstream` workflow.
 
 <!-- next-entry -->
 
+## 5.0.0
+
+- Bump Calibre-Web-Automated to [v5.0.0](https://github.com/crocodilestick/Calibre-Web-Automated/releases/tag/v5.0.0) (upstream release of 2026-12-28).
+  See the upstream release notes for details.
+
 ## 4.0.8.1
 
 - Home Assistant Ingress: open Calibre-Web Automated from the Home Assistant
