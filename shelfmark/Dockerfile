@@ -6,7 +6,7 @@
 # The default below allows a plain `docker build` and is kept in sync by
 # .github/workflows/sync-upstream.yml.
 # ==============================================================================
-ARG BUILD_FROM=ghcr.io/calibrain/shelfmark:v1.8.0
+ARG BUILD_FROM=ghcr.io/calibrain/shelfmark:v1.9.1
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
