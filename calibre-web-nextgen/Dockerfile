@@ -7,7 +7,7 @@
 # The default below allows a plain `docker build` and is kept in sync by
 # .github/workflows/sync-upstream.yml.
 # ==============================================================================
-ARG BUILD_FROM=ghcr.io/new-usemame/calibre-web-nextgen:v4.1.90
+ARG BUILD_FROM=ghcr.io/new-usemame/calibre-web-nextgen:v4.1.110
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
